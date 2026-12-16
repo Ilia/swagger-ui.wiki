@@ -1,1 +1,1 @@
-Welcome to the swagger-ui wiki!
+[How dark mode issues are built](How-dark-mode-issues-are-built)
